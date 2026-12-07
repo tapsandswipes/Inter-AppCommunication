@@ -42,7 +42,7 @@ extension FunboxIACClient {
     }
 
     func downloadSoundFromUrl(_ url: URL) {
-        try? performAction("dounload", parameters: ["url": url.absoluteString])
+        try? performAction("download", parameters: ["url": url.absoluteString])
     }
 
     func playSound(_ sound: String) async throws -> Bool {
@@ -55,7 +55,7 @@ extension FunboxIACClient {
     }
 
     func downloadSoundFromUrl(_ url: URL) async throws {
-        try await performAction("dounload", parameters: ["url": url.absoluteString])
+        try await performAction("download", parameters: ["url": url.absoluteString])
     }
 
 }
